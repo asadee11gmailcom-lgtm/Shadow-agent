@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SHADOW</string>
+    <string name="welcome_title">Salom! Men SHADOW.</string>
+    <string name="welcome_message">Sizni tinglashga tayyorman.</string>
+    <string name="listening">Sizni tinglayapman...</string>
+    <string name="settings">Sozlamalar</string>
+    <string name="about">Ilova haqida</string>
+    <string name="microphone">Gapirish</string>
+</resources>
